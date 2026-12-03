@@ -30,3 +30,13 @@ html{scrollbar-gutter:stable}body{overflow-anchor:none}.news-clock{width:23px;he
 
 .news-body{display:grid;grid-template-columns:minmax(0,1fr) 160px;gap:24px;align-items:start}.news-copy{min-width:0}.news-photo{display:block;border-radius:4px;overflow:hidden;line-height:0}.news-photo img{display:block;width:100%;height:auto}.news-photo:hover{box-shadow:0 0 0 2px #aabfd1}
 @media(max-width:1100px){.news-body{grid-template-columns:1fr;gap:18px}.news-photo{width:180px;max-width:100%}}
+
+@media(max-width:720px){
+ .sidebar-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:center}
+ .sidebar-inner .language-switch{margin-top:0;align-self:center;justify-self:end}
+ .sidebar-inner .language-switch a{min-width:35px;padding:7px}
+ .sidebar-inner nav{grid-column:1 / -1}
+ .news .entry{grid-template-columns:60px minmax(0,1fr);column-gap:10px}
+ .news .date{white-space:nowrap;font-size:11px}
+}
+@media(max-width:390px){.sidebar-inner .brand{font-size:16px;gap:8px}}
